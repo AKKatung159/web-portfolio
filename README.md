@@ -1,36 +1,38 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Katung.dev - Stardew Valley Inspired Portfolio
 
-## Getting Started
+A personal portfolio built with modern web technologies, inspired by the cozy, handcrafted pixel-art aesthetic of Stardew Valley. It acts as a single-page scrolling experience for the main content, with a dedicated `/resume` page, animated using Framer Motion.
 
-First, run the development server:
+## Features
+- **Stardew Valley Aesthetic**: Custom pure Tailwind CSS setup mirroring the colors and vibes of Stardew Valley.
+- **Dark/Light Mode**: Full theme switching using `next-themes`.
+- **Single Page Scroll**: Smooth navigation between Home, About, Projects, and Contact sections.
+- **Framer Motion Animations**: Fade-ins, slide-ups, and hover effects.
+- **Lazy Loaded Assets**: Next.js optimized `<Image>` components for fast load times.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Tech Stack
+- **Framework**: Next.js 15 (App Router)
+- **Styling**: Tailwind CSS v4
+- **Animations**: Framer Motion
+- **Language**: TypeScript
+- **Package Manager**: Bun
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Local Development Setup
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Install Dependencies**
+   ```bash
+   bun install
+   ```
+2. **Run the Development Server**
+   ```bash
+   bun dev
+   ```
+3. **Open the browser**
+   Navigate to [http://localhost:3000](http://localhost:3000) to view the portfolio.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Project Structure
+- `app/layout.tsx`: Root layout including global fonts (`Inter`, `Press Start 2P`), `ThemeProvider`, and `<Navbar>`.
+- `app/page.tsx`: The main landing page containing the Hero, About, Projects, and Contact sections all rendered in a continuous scroll layout with Framer Motion reveals.
+- `app/resume/page.tsx`: Dedicated resume view parsing structured skills, education, and contact data.
+- `app/globals.css`: Tailwind configuration defining the light and dark CSS variables for the Stardew Valley theme.
+- `app/components/`: Reusable pure Tailwind UI components (`Button`, `Card`, `Badge`, `Navbar`, `ThemeToggle`).
+- `public/`: Static assets, images, fonts.
